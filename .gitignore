@@ -56,3 +56,6 @@ frontend/coverage/
 frontend/test-results/
 frontend/playwright-report/
 *.tsbuildinfo
+
+# Runtime data: logs, uploads, ingest checkpoints, caches and sample documents
+data/
